@@ -1,0 +1,31 @@
+package com.mycompany.par;
+import java.util.ArrayList; 
+
+public class ListaCancioness {    
+    
+      private int reproduciendo = 0;
+      private boolean play = false;   
+      private final ArrayList Lista;   
+      
+      public ListaCancioness() {      
+       this.Lista = new ArrayList();
+      }        
+      public void añadircancionalfinal(int cancion){         
+          Lista.add(cancion);
+      }         
+      public void añadircancionposdet (int n){         
+          Lista.add(n);
+      }        
+      public int getReproducir() {         
+          return reproduciendo;
+      }          
+      public void setReproduciendo(int reproduciendo) {         
+          this.reproduciendo = reproduciendo;
+      }       
+      public boolean isPlay() {         
+          return play;
+      }           
+      public void setPlay(boolean play) {         
+          this.play = play;
+      }     
+}
